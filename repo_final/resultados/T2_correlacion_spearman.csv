@@ -1,0 +1,8 @@
+,curvatura_perfil,curvatura_planta,distancia_agua,elevacion,pendiente,tpi,radiacion_potencial
+curvatura_perfil,1.0,0.06,-0.12,-0.14,-0.04,-0.65,0.01
+curvatura_planta,0.06,1.0,0.0,0.01,0.03,-0.03,0.02
+distancia_agua,-0.12,0.0,1.0,0.69,0.59,0.31,-0.05
+elevacion,-0.14,0.01,0.69,1.0,0.75,0.36,-0.01
+pendiente,-0.04,0.03,0.59,0.75,1.0,0.21,-0.09
+tpi,-0.65,-0.03,0.31,0.36,0.21,1.0,-0.01
+radiacion_potencial,0.01,0.02,-0.05,-0.01,-0.09,-0.01,1.0

@@ -1,0 +1,5 @@
+modelo,roc_auc,mejores_hiperparametros
+Random Forest (tuneado),0.9840804284064607,"{'n_estimators': 400, 'min_samples_leaf': 10, 'max_features': 'log2', 'max_depth': 15}"
+XGBoost (tuneado),0.9840104577386303,"{'subsample': 0.8, 'reg_lambda': 2.0, 'n_estimators': 200, 'max_depth': 4, 'learning_rate': 0.03, 'colsample_bytree': 0.7}"
+Regresion Logistica (tuneada),0.9806271046788543,{'lr__C': 100}
+"SVM-RBF (tuneado, N=1500)",0.9793470456983686,"{'svm__gamma': 'scale', 'svm__C': 1}"

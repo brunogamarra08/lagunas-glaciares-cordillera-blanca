@@ -1,0 +1,5 @@
+modelo,roc_auc,params
+XGBoost,0.9896976552701422,"{'subsample': 0.8, 'reg_lambda': 5.0, 'n_estimators': 100, 'max_depth': 2, 'learning_rate': 0.05, 'colsample_bytree': 0.7}"
+Random Forest,0.9894257000124483,"{'n_estimators': 400, 'min_samples_leaf': 10, 'max_features': 'log2', 'max_depth': 15}"
+Regresion Logistica,0.9868428879389313,{'lr__C': 100}
+SVM-RBF (N=1500),0.9862764200782936,"{'svm__gamma': 'scale', 'svm__C': 1}"
